@@ -5,6 +5,7 @@ type DashboardLayoutProps = {
   invoices: React.ReactNode;
   revenue: React.ReactNode;
   users: React.ReactNode;
+  notifications:React.ReactNode;
 };
 
 const DashboardLayout = ({
@@ -12,6 +13,7 @@ const DashboardLayout = ({
   invoices,
   revenue,
   users,
+  notifications
 }: DashboardLayoutProps) => {
   return (
     <div className="flex min-h-screen">
@@ -24,6 +26,7 @@ const DashboardLayout = ({
         </div>
         <div className="pt-8">
           <div>{revenue}</div>
+          <div>{notifications}</div>
         </div>
       </div>
     </div>
